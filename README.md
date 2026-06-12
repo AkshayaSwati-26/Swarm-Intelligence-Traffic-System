@@ -287,33 +287,36 @@ The dashboard provides:
 # 📂 Project Structure
 
 ```bash
-Swarm-Traffic-AI/
+Swarm-Intelligence-Traffic-System/
 │
-├── baseline_system.py
-├── adaptive_signal.py
-├── adaptive_signal_mqtt.py
-├── adaptive_system.py
-├── mqtt_dashboard.py
+├── baseline_system.py        # Fixed-timer baseline controller
+├── adaptive_signal.py        # Edge AI signal controller
+├── adaptive_signal_mqtt.py   # MQTT-enabled swarm controller
+├── adaptive_system.py        # AI + MQTT integrated system
+├── mqtt_dashboard.py         # Real-time monitoring dashboard
+├── train_model.py            # Neural network training
+├── export_to_onnx.py         # ONNX model export
+├── data_logger.py            # Simulation data logging
+├── comparison.py             # Performance comparison
+├── app.py                    # Main application
 │
-├── train_model.py
-├── export_to_onnx.py
-├── traffic_model.onnx
-├── traffic_model.pth
-├── traffic_scaler.pkl
+├── traffic_model.onnx        # Edge AI model
+├── traffic_model.pth         # Trained model weights
+├── traffic_scaler.pkl        # Input scaler
 │
-├── data_logger.py
-├── comparison.py
+├── kpit.sumocfg              # SUMO configuration
+├── kpit.net.xml              # Traffic network
+├── road.net.net.xml          # Road network
 │
-├── kpit.sumocfg
-├── kpit.net.xml
-├── road.net.net.xml
+├── traffic_training_data.csv # Training dataset
+├── comparison_results.csv    # Benchmark results
 │
-├── traffic_training_data.csv
-├── comparison_results.csv
+├── run_junction_J1.bat       # Run Junction J1
+├── run_junction_J2.bat       # Run Junction J2
+├── run_junction_J3.bat       # Run Junction J3
 │
-├── app.py
-├── requirements.txt
-└── README.md
+├── requirements.txt          # Dependencies
+└── README.md                 # Documentation
 ```
 
 ---
